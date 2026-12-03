@@ -15,6 +15,14 @@ export const catalogCategories = [
     path: "/sasharitycakes/pastries",
   },
   {
+      id: "healthy-cakes-pastries",
+      title: "Healthy Cakes & Pastries",
+      description:
+        "Wholesome treats for a healthier you. Carefully prepared cakes and pastries for people who want to lose weight, eat healthier and stay in a calorie deficit without giving up the joy of good food.",
+      image: "/images/healthy/healthy-collection.jpg",
+      path: "/sasharitycakes/healthy-cakes-pastries",
+    },
+  {
     id: "drinks",
     title: "Drinks",
     description: "Refreshing drinks for everyday moments and events.",
@@ -239,4 +247,52 @@ export const catalogProducts = {
       description: "Styling concepts for memorable occasions.",
     },
   ],
+    "healthy-cakes-pastries": [
+    {
+      id: "healthy-wheat-loaf",
+      name: "Wheat Cake Loaf",
+      image: "/images/healthy/wheat-cake-loaf.jpg",
+      price: 20000,
+      description:
+        "A wholesome wheat cake loaf, carefully prepared for a satisfying everyday treat.",
+    },
+    {
+      id: "healthy-vanilla-oat-loaf",
+      name: "Vanilla Oat Cake Loaf",
+      image: "/images/healthy/vanilla-oat-cake-loaf.jpg",
+      price: 25000,
+      description:
+        "A soft vanilla oat cake loaf made for those who enjoy a more wholesome sweet treat.",
+    },
+    {
+      id: "healthy-wheat-meat-pie",
+      name: "Wheat Meatpies",
+      image: "/images/healthy/wheat-meatpies.jpg",
+      price: 2000,
+      description:
+        "Savory wheat-crust meat pies with a delicious filling.",
+      minimumOrder: 15,
+      deliveryNote: "Minimum order: 15 pieces.",
+    },
+    {
+      id: "healthy-wheat-chicken-pie",
+      name: "Wheat Chicken Pies",
+      image: "/images/healthy/wheat-chicken-pies.jpg",
+      price: 2000,
+      description:
+        "Savory wheat-crust chicken pies prepared for a satisfying snack.",
+      minimumOrder: 15,
+      deliveryNote: "Minimum order: 15 pieces.",
+    },
+    {
+      id: "healthy-wheat-carrot-cake",
+      name: "Wheat Carrot Cake",
+      image: "/images/healthy/wheat-carrot-cake.jpg",
+      price: 25000,
+      description:
+        "A moist wheat carrot cake with a naturally rich flavour.",
+    },
+  ],
 };
+
+

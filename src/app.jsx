@@ -5,6 +5,7 @@ import "./app.css";
 import CakesPage from "./CakesPage";
 import CatalogCategoryPage from "./CatalogCategoryPage";
 import Sasharitech from "./Sasharitech";
+import DanceAndFit from "./DanceAndFit"; 
 
 function Home() {
   return (
@@ -31,60 +32,69 @@ function Home() {
         </p>
       </section>
 
-      <section className="brand-grid" aria-label="Explore Sasharity">
-        <Link to="/sasharitycakes" className="brand-card">
-          <div className="brand-card-image">
-            <img
-                src="/images/sasharity-cakes.jpg"
-                alt="Elegant celebration cake"
-            />
-            <span className="image-overlay">
-                Explore SASHARITY CAKES
-            </span>
-            </div>
-          <div className="brand-card-content">
-            <p className="card-label">CELEBRATIONS</p>
-            <h2>Sasharity Cakes</h2>
-            <p>Cakes, gifts and memorable occasions.</p>
-            <span className="card-link">Discover the collection</span>
-          </div>
-        </Link>
+      
+<section className="brand-grid" aria-label="Explore Sasharity">
+  <Link to="/sasharitycakes" className="brand-card">
+    <div className="brand-card-image">
+      <img
+        src="/images/sasharity-cakes.jpg"
+        alt="Elegant celebration cake"
+      />
+      <span className="image-overlay">
+        Explore SASHARITY CAKES
+      </span>
+    </div>
 
-        <Link to="/sasharitech" className="brand-card">
-          <img
-            src="/images/sasharitech.jpg"
-            alt="Minimalist creative technology workspace"
-          />
-          <span className="image-overlay">
-                Explore SASHARITECH
-            </span>
-          <div className="brand-card-content">
-            <p className="card-label">TECHNOLOGY</p>
-            <h2>Sasharitech</h2>
-            <p>Digital experiences built with intention.</p>
-            <span className="card-link">Explore digital solutions</span>
-          </div>
-        </Link>
+    <div className="brand-card-content">
+      <p className="card-label">CELEBRATIONS</p>
+      <h2>Sasharity Cakes</h2>
+      <p>Cakes, gifts and memorable occasions.</p>
+      <span className="card-link">Discover the collection</span>
+    </div>
+  </Link>
 
-        <Link
-          to="/danceandfitwithsasharity"
-          className="brand-card"
-        >
-          <img
-            src="/images/danceandfit.jpg"
-            alt="Woman dancing in a light-filled studio"
-          />
-          <span className="image-overlay">
-                Explore DANCE WITH SASHARITY 
-            </span>
-          <div className="brand-card-content">
-            <p className="card-label">LIFESTYLE</p>
-            <h2>Dance &amp; Fitness</h2>
-            <p>Movement, wellbeing and shared experiences.</p>
-            <span className="card-link">Explore the experience</span>
-          </div>
-        </Link>
-      </section>
+  <Link to="/sasharitech" className="brand-card">
+    <div className="brand-card-image">
+      <img
+        src="/images/sasharitech.jpg"
+        alt="Minimalist creative technology workspace"
+      />
+      <span className="image-overlay">
+        Explore SASHARITECH
+      </span>
+    </div>
+
+    <div className="brand-card-content">
+      <p className="card-label">TECHNOLOGY</p>
+      <h2>Sasharitech</h2>
+      <p>Digital experiences built with intention.</p>
+      <span className="card-link">Explore digital solutions</span>
+    </div>
+  </Link>
+
+  <Link
+    to="/danceandfitwithsasharity"
+    className="brand-card"
+  >
+    <div className="brand-card-image">
+      <img
+        src="/images/danceandfit.jpg"
+        alt="Woman dancing in a light-filled studio"
+      />
+      <span className="image-overlay">
+        Explore DANCE WITH SASHARITY
+      </span>
+    </div>
+
+    <div className="brand-card-content">
+      <p className="card-label">LIFESTYLE</p>
+      <h2>Dance &amp; Fitness</h2>
+      <p>Movement, wellbeing and shared experiences.</p>
+      <span className="card-link">Explore the experience</span>
+    </div>
+  </Link>
+</section>
+
 
       <footer className="home-footer">
         <span>SASHARITY</span>
@@ -97,17 +107,6 @@ function Home() {
 }
 
 
-
-function Dance() {
-  return (
-    <main className="simple-page">
-      <p className="eyebrow">DANCEANDFITWITHSASHARITY</p>
-      <h1>Move. Nourish. Connect.</h1>
-      <p>Private dance classes, social dance, fitness and healthy food.</p>
-      <Link to="/">Back to Sasharity</Link>
-    </main>
-  );
-}
 
 export default function App() {
   return (
@@ -137,7 +136,7 @@ export default function App() {
 
         <Route
         path="/danceandfitwithsasharity"
-        element={<Dance />}
+        element={<DanceAndFit />}
         />
 
       </Routes>

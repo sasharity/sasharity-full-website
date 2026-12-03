@@ -86,6 +86,24 @@ export default function CakesPage() {
         </a>
       </section>
 
+
+<section className="cakes-instagram">
+  <p className="cakes-eyebrow">FOLLOW THE SWEETNESS</p>
+  <h2>Celebrations worth sharing.</h2>
+  <p>
+    Beautiful cakes, thoughtful gifts and a little inspiration
+    for your next special occasion.
+  </p>
+  <a
+    href="https://www.instagram.com/sasharitycakes/"
+    target="_blank"
+    rel="noreferrer"
+  >
+    Follow @sasharitycakes
+  </a>
+</section>
+
+
       <footer className="cakes-footer">
         <Link className="cakes-logo" to="/">
           SASHARITY

@@ -2,8 +2,20 @@ import { useEffect, useState } from "react";
 import "./Portfolio.css";
 
 const projects = [
+  
+{
+  number: "01",
+  title: "Nourish Loop",
+  category: "Full-Stack Web Application",
+  description:
+    "A recipe discovery and meal-planning application that helps users explore recipes, filter meals, save favourites and organise their meal choices.",
+  technologies: ["Next.js", "React", "Tailwind CSS", "Supabase"],
+  image: "/images/nourish-loop.png",
+  link: "https://nourish-loop-omega.vercel.app/",
+},
+
   {
-    number: "01",
+    number: "02",
     title: "LMN Psychiatry",
     category: "Web Application",
     description:
@@ -13,7 +25,7 @@ const projects = [
     link: "https://lmnpsychiatry.com/"
   },
   {
-    number: "02",
+    number: "03",
     title: "LagosToDo",
     category: "Web Application",
     description:
@@ -23,7 +35,7 @@ const projects = [
     link: "https://sasharity.github.io/wdd231/finalproject/",
   },
   {
-    number: "03",
+    number: "04",
     title: "Invoice Tracker",
     category: "Full Stack Application",
     description:
@@ -33,7 +45,7 @@ const projects = [
     link: "https://invoice-tracker-363n.onrender.com/",
   },
   {
-    number: "04",
+    number: "05",
     title: "Handcrafted Haven",
     category: "E-Commerce",
     description:
@@ -43,7 +55,7 @@ const projects = [
     link: "https://handcrafted-haven-8qutyxpsw-kihernandezs-projects.vercel.app/",
   },
   {
-    number: "05",
+    number: "06",
     title: "I Can Work Hub",
     category: "Marketplace Concept",
     description:

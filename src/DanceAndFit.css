@@ -1,0 +1,803 @@
+
+.dancefit-page {
+  --df-black: #171513;
+  --df-dark: #211d1a;
+  --df-pink: #c83f78;
+  --df-beige: #f3eee6;
+  --df-muted: #b8ada3;
+  --df-white: #fffdf9;
+
+  background: var(--df-black);
+  color: var(--df-beige);
+  min-height: 100vh;
+  overflow: hidden;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.dancefit-page * {
+  box-sizing: border-box;
+}
+
+.dancefit-page a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.dancefit-page img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dancefit-header {
+  min-height: 82px;
+  padding: 18px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  border-bottom: 1px solid rgba(243, 238, 230, 0.1);
+}
+
+.dancefit-logo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: 0.08em;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.dancefit-logo small {
+  font-family: Arial, sans-serif;
+  color: var(--df-pink);
+  font-size: 0.58rem;
+  letter-spacing: 0.25em;
+}
+
+.dancefit-nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.dancefit-nav a,
+.dancefit-header-cta {
+  font-size: 0.75rem;
+}
+
+.dancefit-nav a {
+  color: var(--df-muted);
+  transition: color 200ms ease;
+}
+
+.dancefit-nav a:hover,
+.dancefit-text-link:hover {
+  color: var(--df-pink);
+}
+
+.dancefit-header-cta {
+  border: 1px solid var(--df-pink);
+  padding: 12px 19px;
+  transition: background 200ms ease;
+}
+
+.dancefit-header-cta:hover {
+  background: var(--df-pink);
+}
+
+.dancefit-hero {
+  display: grid;
+  grid-template-columns: 1fr 0.95fr;
+  align-items: center;
+  gap: 5%;
+  padding: 85px 6% 90px;
+}
+
+.dancefit-hero-content {
+  max-width: 620px;
+}
+
+.dancefit-eyebrow {
+  margin: 0 0 20px;
+  color: var(--df-pink);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  line-height: 1.6;
+}
+
+.dancefit-hero h1,
+.dancefit-intro h2,
+.dancefit-section h2,
+.dancefit-classes h2,
+.dancefit-socials h2,
+.dancefit-events h2,
+.dancefit-fitness h2,
+.dancefit-wellness h2,
+.dancefit-food h2,
+.dancefit-instagram h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 1.08;
+}
+
+.dancefit-hero h1 {
+  font-size: clamp(3.2rem, 6.5vw, 6.2rem);
+}
+
+.dancefit-hero h1 span {
+  color: var(--df-pink);
+}
+
+.dancefit-hero-description {
+  max-width: 490px;
+  margin: 27px 0 0;
+  color: var(--df-muted);
+  font-size: 0.98rem;
+  line-height: 1.9;
+}
+
+.dancefit-hero-actions,
+.dancefit-social-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 13px;
+  margin-top: 30px;
+}
+
+.dancefit-button {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 20px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  transition: background 200ms ease, color 200ms ease, border-color 200ms ease;
+}
+
+.dancefit-button-pink {
+  background: var(--df-pink);
+  border: 1px solid var(--df-pink);
+  color: var(--df-white) !important;
+}
+
+.dancefit-button-pink:hover {
+  background: transparent;
+  color: var(--df-pink) !important;
+}
+
+.dancefit-button-outline {
+  border: 1px solid rgba(243, 238, 230, 0.4);
+  color: var(--df-beige) !important;
+}
+
+.dancefit-button-outline:hover {
+  border-color: var(--df-pink);
+  color: var(--df-pink) !important;
+}
+
+.dancefit-hero-note {
+  margin-top: 22px;
+  color: var(--df-muted);
+  font-size: 0.72rem;
+}
+
+.dancefit-hero-image {
+  position: relative;
+  height: 570px;
+  min-height: 400px;
+}
+
+.dancefit-hero-image::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: linear-gradient(0deg, rgba(23, 21, 19, 0.65), transparent 55%);
+}
+
+.dancefit-image-caption {
+  position: absolute;
+  z-index: 1;
+  bottom: 24px;
+  left: 25px;
+  right: 25px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--df-white);
+  font-size: 0.63rem;
+  letter-spacing: 0.15em;
+}
+
+.dancefit-intro {
+  padding: 95px 8%;
+  background: var(--df-beige);
+  color: var(--df-black);
+  text-align: center;
+}
+
+.dancefit-intro h2 {
+  font-size: clamp(2.5rem, 5vw, 4.3rem);
+}
+
+.dancefit-intro > p:last-child {
+  max-width: 650px;
+  margin: 25px auto 0;
+  color: #71675e;
+  font-size: 0.93rem;
+  line-height: 1.9;
+}
+
+.dancefit-section,
+.dancefit-events {
+  padding: 100px 6%;
+}
+
+.dancefit-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 35px;
+  margin-bottom: 38px;
+}
+
+.dancefit-section-heading h2,
+.dancefit-classes h2,
+.dancefit-socials h2,
+.dancefit-events h2,
+.dancefit-fitness h2,
+.dancefit-wellness h2,
+.dancefit-food h2 {
+  font-size: clamp(2.4rem, 4.5vw, 4rem);
+}
+
+.dancefit-section-heading > p {
+  max-width: 360px;
+  margin: 0 0 5px;
+  color: var(--df-muted);
+  font-size: 0.87rem;
+  line-height: 1.8;
+}
+
+.dancefit-style-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.dancefit-style-card {
+  min-width: 0;
+  background: var(--df-dark);
+}
+
+.dancefit-style-image {
+  height: 350px;
+  overflow: hidden;
+}
+
+.dancefit-style-image img,
+.dancefit-hero-image img,
+.dancefit-socials-image img,
+.dancefit-classes-image img,
+.dancefit-fitness-image img,
+.dancefit-wellness-image img,
+.dancefit-food-image img {
+  transition: transform 500ms ease;
+}
+
+.dancefit-style-card:hover img {
+  transform: scale(1.04);
+}
+
+.dancefit-style-content {
+  padding: 24px;
+}
+
+.dancefit-style-content h3,
+.dancefit-class-option h3,
+.dancefit-event-grid h3 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.55rem;
+  font-weight: 400;
+}
+
+.dancefit-style-content p {
+  min-height: 82px;
+  color: var(--df-muted);
+  font-size: 0.82rem;
+  line-height: 1.8;
+}
+
+.dancefit-style-content a,
+.dancefit-text-link {
+  color: var(--df-pink);
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.dancefit-style-content a span {
+  margin-left: 7px;
+}
+
+.dancefit-classes {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  background: var(--df-beige);
+  color: var(--df-black);
+}
+
+.dancefit-classes-image {
+  min-height: 720px;
+}
+
+.dancefit-classes-content {
+  padding: 75px 9%;
+}
+
+.dancefit-classes-content > p:not(.dancefit-eyebrow) {
+  color: #71675e;
+  font-size: 0.88rem;
+  line-height: 1.9;
+}
+
+.dancefit-class-list {
+  margin-top: 34px;
+}
+
+.dancefit-class-option {
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  gap: 13px;
+  padding: 18px 0;
+  border-top: 1px solid rgba(23, 21, 19, 0.15);
+}
+
+.dancefit-class-option > span {
+  color: var(--df-pink);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.dancefit-class-option h3 {
+  font-size: 1.2rem;
+}
+
+.dancefit-class-option p {
+  margin: 7px 0 0;
+  color: #71675e;
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+
+.dancefit-price {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 22px 0;
+  margin: 10px 0 24px;
+  border-top: 1px solid rgba(23, 21, 19, 0.15);
+}
+
+.dancefit-price span,
+.dancefit-price small {
+  color: #71675e;
+  font-size: 0.74rem;
+}
+
+.dancefit-price strong {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.55rem;
+  font-weight: 400;
+}
+
+.dancefit-socials {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 6%;
+  padding: 100px 8%;
+}
+
+.dancefit-socials-content > p:not(.dancefit-eyebrow) {
+  max-width: 520px;
+  color: var(--df-muted);
+  font-size: 0.9rem;
+  line-height: 1.9;
+}
+
+.dancefit-socials-image {
+  height: 460px;
+}
+
+.dancefit-venue {
+  margin-top: 30px;
+  padding: 20px 0;
+  border-top: 1px solid rgba(243, 238, 230, 0.16);
+  border-bottom: 1px solid rgba(243, 238, 230, 0.16);
+}
+
+.dancefit-venue span {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--df-pink);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.dancefit-venue strong {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.35rem;
+  font-weight: 400;
+}
+
+.dancefit-venue p {
+  margin: 7px 0 0;
+  color: var(--df-muted);
+  font-size: 0.8rem;
+}
+
+.dancefit-events {
+  background: var(--df-dark);
+}
+
+.dancefit-event-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-bottom: 32px;
+}
+
+.dancefit-event-grid article {
+  padding: 30px 25px;
+  border: 1px solid rgba(243, 238, 230, 0.13);
+}
+
+.dancefit-event-grid article > span {
+  display: block;
+  margin-bottom: 30px;
+  color: var(--df-pink);
+  font-size: 0.72rem;
+}
+
+.dancefit-event-grid h3 {
+  font-size: 1.4rem;
+}
+
+.dancefit-event-grid p {
+  margin-bottom: 0;
+  color: var(--df-muted);
+  font-size: 0.82rem;
+  line-height: 1.8;
+}
+
+.dancefit-fitness,
+.dancefit-wellness,
+.dancefit-food {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+
+.dancefit-fitness-image,
+.dancefit-wellness-image,
+.dancefit-food-image {
+  height: 540px;
+  overflow: hidden;
+}
+
+.dancefit-fitness-content,
+.dancefit-wellness-content,
+.dancefit-food-content {
+  padding: 65px 10%;
+}
+
+.dancefit-fitness-content > p:not(.dancefit-eyebrow),
+.dancefit-wellness-content > p:not(.dancefit-eyebrow),
+.dancefit-food-content > p:not(.dancefit-eyebrow) {
+  color: var(--df-muted);
+  font-size: 0.9rem;
+  line-height: 1.9;
+}
+
+.dancefit-fitness-content .dancefit-text-link {
+  display: inline-block;
+  margin-top: 15px;
+}
+
+.dancefit-wellness {
+  background: var(--df-beige);
+  color: var(--df-black);
+}
+
+.dancefit-wellness-content > p:not(.dancefit-eyebrow) {
+  color: #71675e;
+}
+
+.dancefit-wellness-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 25px;
+}
+
+.dancefit-wellness-topics span {
+  padding: 9px 12px;
+  border: 1px solid rgba(23, 21, 19, 0.2);
+  font-size: 0.7rem;
+}
+
+.dancefit-food {
+  background: var(--df-dark);
+}
+
+.dancefit-food-content .dancefit-button {
+  margin-top: 16px;
+}
+
+.dancefit-instagram {
+  padding: 100px 20px;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 100%, rgba(200, 63, 120, 0.17), transparent 60%),
+    var(--df-black);
+}
+
+.dancefit-instagram h2 {
+  font-size: clamp(2.3rem, 4vw, 3.7rem);
+}
+
+.dancefit-instagram > p:not(.dancefit-eyebrow) {
+  color: var(--df-muted);
+  font-size: 0.87rem;
+  line-height: 1.8;
+}
+
+.dancefit-instagram .dancefit-button {
+  margin-top: 18px;
+}
+
+.dancefit-footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  padding: 55px 6% 25px;
+  border-top: 1px solid rgba(243, 238, 230, 0.12);
+}
+
+.dancefit-footer > div:first-child p {
+  color: var(--df-muted);
+  font-size: 0.77rem;
+}
+
+.dancefit-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 18px;
+}
+
+.dancefit-footer-links a,
+.dancefit-footer-bottom {
+  color: var(--df-muted);
+  font-size: 0.72rem;
+}
+
+.dancefit-footer-links a:hover,
+.dancefit-footer-bottom a:hover {
+  color: var(--df-pink);
+}
+
+.dancefit-footer-bottom {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(243, 238, 230, 0.12);
+}
+
+.dancefit-footer-bottom a {
+  color: var(--df-beige);
+}
+
+@media (max-width: 1050px) {
+  .dancefit-nav {
+    gap: 14px;
+  }
+
+  .dancefit-hero {
+    padding-top: 65px;
+  }
+
+  .dancefit-hero-image {
+    height: 480px;
+  }
+
+  .dancefit-classes-content {
+    padding: 55px 7%;
+  }
+}
+
+@media (max-width: 760px) {
+  .dancefit-header {
+    flex-wrap: wrap;
+    padding: 17px 6%;
+  }
+
+  .dancefit-nav {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    padding: 8px 0 3px;
+    justify-content: flex-start;
+  }
+
+  .dancefit-nav a {
+    flex: 0 0 auto;
+    font-size: 0.7rem;
+  }
+
+  .dancefit-header-cta {
+    margin-left: auto;
+  }
+
+  .dancefit-hero,
+  .dancefit-classes,
+  .dancefit-socials,
+  .dancefit-fitness,
+  .dancefit-wellness,
+  .dancefit-food {
+    grid-template-columns: 1fr;
+  }
+
+  .dancefit-hero {
+    gap: 35px;
+    padding: 65px 6% 70px;
+  }
+
+  .dancefit-hero-image {
+    height: 420px;
+    min-height: 0;
+  }
+
+  .dancefit-intro {
+    padding: 75px 7%;
+  }
+
+  .dancefit-section,
+  .dancefit-events {
+    padding: 75px 6%;
+  }
+
+  .dancefit-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .dancefit-style-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .dancefit-style-image {
+    height: 360px;
+  }
+
+  .dancefit-style-content p {
+    min-height: 0;
+  }
+
+  .dancefit-classes-image {
+    min-height: 0;
+    height: 380px;
+  }
+
+  .dancefit-classes-content {
+    padding: 65px 7%;
+  }
+
+  .dancefit-socials {
+    gap: 35px;
+    padding: 75px 7%;
+  }
+
+  .dancefit-socials-image {
+    height: 360px;
+  }
+
+  .dancefit-event-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dancefit-event-grid article {
+    padding: 24px;
+  }
+
+  .dancefit-event-grid article > span {
+    margin-bottom: 18px;
+  }
+
+  .dancefit-fitness-image,
+  .dancefit-wellness-image,
+  .dancefit-food-image {
+    height: 360px;
+  }
+
+  .dancefit-fitness-content,
+  .dancefit-wellness-content,
+  .dancefit-food-content {
+    padding: 60px 7%;
+  }
+
+  .dancefit-wellness-image {
+    order: -1;
+  }
+
+  .dancefit-instagram {
+    padding: 75px 7%;
+  }
+
+  .dancefit-footer {
+    grid-template-columns: 1fr;
+    padding: 45px 6% 25px;
+  }
+
+  .dancefit-footer-links {
+    justify-content: flex-start;
+  }
+
+  .dancefit-footer-bottom {
+    grid-column: auto;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 420px) {
+  .dancefit-hero h1 {
+    font-size: 3rem;
+  }
+
+  .dancefit-hero-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .dancefit-hero-actions .dancefit-button {
+    width: 100%;
+  }
+
+  .dancefit-hero-image {
+    height: 330px;
+  }
+
+  .dancefit-style-image {
+    height: 300px;
+  }
+
+  .dancefit-image-caption {
+    left: 15px;
+    right: 15px;
+    font-size: 0.55rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dancefit-page *,
+  .dancefit-page *::before,
+  .dancefit-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

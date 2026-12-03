@@ -267,3 +267,44 @@
     flex-direction: column;
   }
 }
+
+
+/* Instagram section */
+
+.cakes-page .cakes-instagram {
+  padding: 95px 6%;
+  text-align: center;
+  background: linear-gradient(135deg, #171513, #281b20);
+  color: #fffdf9;
+}
+
+.cakes-page .cakes-instagram h2 {
+  margin: 20px 0 12px;
+  font: 400 clamp(2.4rem, 5vw, 4rem)/1.15 Georgia, serif;
+  letter-spacing: -0.04em;
+}
+
+.cakes-page .cakes-instagram > p:not(.cakes-eyebrow) {
+  max-width: 580px;
+  margin: 0 auto;
+  color: #b8ada3;
+  line-height: 1.8;
+}
+
+.cakes-page .cakes-instagram a {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 15px 24px;
+  border: 1px solid rgba(243, 238, 230, 0.5);
+  color: #fffdf9;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: border-color 250ms ease, color 250ms ease;
+}
+
+.cakes-page .cakes-instagram a:hover {
+  border-color: #c83f78;
+  color: #e58ab1;
+}
+

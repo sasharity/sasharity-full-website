@@ -525,6 +525,23 @@ const handleEnquirySubmit = (event) => {
 </section>
 
 
+<section className="tech-instagram">
+  <p className="tech-eyebrow">FOLLOW THE INNOVATION</p>
+  <h2>Ideas, creativity and technology.</h2>
+  <p>
+    Follow our journey through digital experiences, software
+    development, creative projects and technology.
+  </p>
+  <a
+    href="https://www.instagram.com/sasharitech/"
+    target="_blank"
+    rel="noreferrer"
+  >
+    Follow @sasharitech
+  </a>
+</section>
+
+
       <footer className="tech-footer">
         <Link to="/" className="tech-logo">
           SASHARITECH<span>.</span>
