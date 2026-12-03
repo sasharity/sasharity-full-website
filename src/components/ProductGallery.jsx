@@ -78,7 +78,7 @@ export default function ProductGallery({
                     target="_blank"
                     rel="noreferrer"
                   >
-                    Enquire ↗
+                    Enquire Here
                   </a>
                 </div>
               </div>

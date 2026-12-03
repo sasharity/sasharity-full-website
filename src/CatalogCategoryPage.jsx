@@ -68,7 +68,8 @@ export default function CatalogCategoryPage() {
                 )}
 
                 <span className="subcategory-link">
-                  View designs ↗
+                  View designs 
+                  
                 </span>
               </div>
             </Link>

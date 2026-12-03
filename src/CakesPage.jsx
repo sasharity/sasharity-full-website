@@ -62,7 +62,7 @@ export default function CakesPage() {
               <div className="category-card-content">
                 <h3>{category.title}</h3>
                 <p>{category.description}</p>
-                <span>Explore collection ↗</span>
+                <span>Explore collection </span>
               </div>
             </Link>
           ))}
